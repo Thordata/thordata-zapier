@@ -1,0 +1,38 @@
+{
+  "name": "thordata-zapier-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "thordata-zapier",
+    "thordata-zapier-testenv"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build:test": "node scripts/build.mjs test",
+    "build:production": "node scripts/build.mjs production",
+    "check:language": "node scripts/check-language.mjs",
+    "check:parity": "node scripts/check-parity.mjs",
+    "check:artifacts": "node scripts/check-artifacts.mjs",
+    "check:docs": "node scripts/check-docs.mjs",
+    "verify": "node scripts/verify.mjs",
+    "package:release": "node scripts/package-release.mjs",
+    "snapshots:test": "node scripts/update-snapshots.mjs test",
+    "snapshots:production": "node scripts/update-snapshots.mjs production",
+    "smoke:test": "node scripts/smoke.mjs test",
+    "smoke:production": "node scripts/smoke.mjs production"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.3",
+    "adm-zip": "0.6.1",
+    "dotenv": "17.2.1",
+    "esbuild": "0.25.12",
+    "nock": "14.0.10",
+    "node": "22.23.5",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4",
+    "zapier-platform-cli": "19.3.0",
+    "zapier-platform-core": "19.3.0"
+  }
+}

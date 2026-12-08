@@ -1,0 +1,8 @@
+{
+  "name": "thordata-zapier-testenv", "version": "0.2.0", "private": true,
+  "description": "Private Thordata test environment integration for Zapier",
+  "type": "module", "main": "dist/index.js", "exports": "./dist/index.js", "license": "MIT",
+  "engines": { "node": "22.x" },
+  "files": ["dist", "README.md", "PRIVACY.md", "CHANGELOG.md", "LICENSE"],
+  "dependencies": { "zapier-platform-core": "19.3.0" }
+}

@@ -1,0 +1,12 @@
+.env
+.env.*
+.zapierapprc
+src/
+schemas/
+test/
+tests/
+evidence/
+RESEARCH.md
+DEVELOPMENT.md
+*.map
+build/

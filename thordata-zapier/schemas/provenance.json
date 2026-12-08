@@ -1,0 +1,137 @@
+{
+  "environment": "production",
+  "generatedAt": "2026-11-20T08:16:55.457Z",
+  "englishUiNormalizationVersion": "1",
+  "schemaVersion": "1",
+  "operationIds": [
+    "linkedin_company_information_by-url",
+    "linkedin_job_listings_information_by-job-url",
+    "youtube_video-post_by-keyword",
+    "youtube_video-post_by-explore",
+    "facebook_profile_by-profiles-url",
+    "twitter_profile_by-profileurl",
+    "amazon_product_by-category-url"
+  ],
+  "engineIds": [
+    "google",
+    "google_ai_mode",
+    "google_web",
+    "google_shopping",
+    "google_local",
+    "google_videos",
+    "google_news",
+    "google_flights",
+    "google_images",
+    "google_lens",
+    "google_trends",
+    "google_hotels",
+    "google_play",
+    "google_play_product",
+    "google_play_games",
+    "google_play_movies",
+    "google_play_books",
+    "google_jobs",
+    "google_scholar",
+    "google_scholar_cite",
+    "google_scholar_author",
+    "google_maps",
+    "google_finance",
+    "google_finance_markets",
+    "google_patents",
+    "google_patents_details",
+    "bing",
+    "bing_images",
+    "bing_videos",
+    "bing_news",
+    "bing_maps",
+    "bing_shopping",
+    "yandex",
+    "duckduckgo"
+  ],
+  "sources": [
+    {
+      "sourceUrl": "https://api.thordata.com/serp/playground/schema?lang=en",
+      "attemptedAt": "2026-11-20T08:16:50.865Z",
+      "retrievedAt": "2026-11-20T08:16:53.466Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "46ed868a602118e47840bfd2eeb8115ffa766acb661bcffc7d594342213183a1"
+    },
+    {
+      "sourceUrl": "https://api.thordata.com/web-scraper/schema/operations",
+      "attemptedAt": "2026-11-20T08:16:50.916Z",
+      "retrievedAt": "2026-11-20T08:16:52.553Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "d6095619f9ac678a299eb56599d407af3147894f8ad9981226aad247e9b5c7e6"
+    },
+    {
+      "sourceUrl": "https://api.thordata.com/web-scraper/schema/parameters?spider_id=amazon_product_by-category-url",
+      "attemptedAt": "2026-11-20T08:16:53.480Z",
+      "retrievedAt": "2026-11-20T08:16:55.450Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "e32c64e1e1665823adc849ccdf1e6142aca42337d7e9764b87f90524747b87b3"
+    },
+    {
+      "sourceUrl": "https://api.thordata.com/web-scraper/schema/parameters?spider_id=facebook_profile_by-profiles-url",
+      "attemptedAt": "2026-11-20T08:16:53.478Z",
+      "retrievedAt": "2026-11-20T08:16:54.275Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "c8614c86770a8107bdded0d8fa3c2b53fbb001576dd05977b45603c36b3487aa"
+    },
+    {
+      "sourceUrl": "https://api.thordata.com/web-scraper/schema/parameters?spider_id=linkedin_company_information_by-url",
+      "attemptedAt": "2026-11-20T08:16:53.474Z",
+      "retrievedAt": "2026-11-20T08:16:53.820Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "4f3ebc3cf89f9acf3386fd20a77f1c920499ea5e62c72aad725da48775585ccf"
+    },
+    {
+      "sourceUrl": "https://api.thordata.com/web-scraper/schema/parameters?spider_id=linkedin_job_listings_information_by-job-url",
+      "attemptedAt": "2026-11-20T08:16:53.475Z",
+      "retrievedAt": "2026-11-20T08:16:53.815Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "391cf728cb0afe8dfca9df5d774b5bc2c57834e11e206b5c1cc71ea3eaf3ffae"
+    },
+    {
+      "sourceUrl": "https://api.thordata.com/web-scraper/schema/parameters?spider_id=twitter_profile_by-profileurl",
+      "attemptedAt": "2026-11-20T08:16:53.479Z",
+      "retrievedAt": "2026-11-20T08:16:54.292Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "0427573e922a1fc7a1aca935edde2e8d2e7206def677cd089e8496e59ac648fa"
+    },
+    {
+      "sourceUrl": "https://api.thordata.com/web-scraper/schema/parameters?spider_id=youtube_video-post_by-explore",
+      "attemptedAt": "2026-11-20T08:16:53.477Z",
+      "retrievedAt": "2026-11-20T08:16:54.169Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "e81619327fe2e69b96d868aa0c2fa6bbe8606dcd74f8932b41fdbe2ecd8e4349"
+    },
+    {
+      "sourceUrl": "https://api.thordata.com/web-scraper/schema/parameters?spider_id=youtube_video-post_by-keyword",
+      "attemptedAt": "2026-11-20T08:16:53.475Z",
+      "retrievedAt": "2026-11-20T08:16:54.166Z",
+      "liveRefreshVerified": true,
+      "schemaVersion": "1",
+      "sourceSha256": "2cfaf44207c82a919f20b9650f9dc1f117a56fa6feac7b3d6b5df750474eda81"
+    }
+  ],
+  "artifacts": {
+    "serp.json": {
+      "sha256": "2febd3efb22c27de3877d7a3fc3824380b037bf5da17fc64ef5762a633a64e08"
+    },
+    "web-scraper.json": {
+      "sha256": "13d5303ef36b0c546b80103be53e8ad890a40a94912061a719ba2336d157961b"
+    }
+  },
+  "localMigration": {
+    "date": "2026-11-21",
+    "reason": "Preserve the prior released operation order during the SDK endpoint rollout; no new catalog source was captured."
+  }
+}

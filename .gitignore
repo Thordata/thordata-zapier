@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+artifacts/
+evidence/
+.env
+.env.*
+!.env.example
+.zapierapprc
+coverage/
+# Release archives are attached to a release, never committed.
+*.zip
